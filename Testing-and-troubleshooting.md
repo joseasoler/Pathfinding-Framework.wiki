@@ -16,4 +16,8 @@ The inspector option in the mod settings window enables multiple editors which a
 
 ![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/ebc6c202-d691-4b28-a301-6e96c4334c29)
 
-This inspector can be enabled in-game by holding Ctrl+Shift+Q.
+This inspector can be enabled in-game by holding Ctrl+Shift+Q and hovering over the chosen map position. It displays detailed information about each one of the path costs present in that cell. It also displays the terrain path costs for each one of the movement types in the game.
+
+#### Total movement costs inspector
+
+![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/b2502be3-9dac-4884-b984-8dc68a5edb20)
