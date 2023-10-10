@@ -24,3 +24,8 @@ This inspector can be enabled in-game by holding Ctrl+Shift+Q and hovering over 
 
 Displays the total path costs for this cell for each movement type currently present in the map. It will also show the path costs of the two vanilla path grids, which can be useful to pinpoint issues.
 
+#### Region inspector
+
+![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/8ae27188-6690-44dc-8375-8ec3ad6e9052)
+
+Shows information about the map region to which the current cell belongs. RimWorld splits each map into different regions, which are used for optimizing pathfinding. 
