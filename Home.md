@@ -128,6 +128,62 @@ https://github.com/joseasoler/Pathfinding-Framework/blob/main/1.4/Core/Defs/Move
 
 * `manhuntersRequireWater`: When set, animals with this movement type can only appear as manhunters on world tiles with access to water.
 
+## Available terrain tags
+
+Terrain tags are used to categorize different terrains based on their characteristics. Since vanilla tags for natural terrains are not entirely appropriate for pathfinding purposes, Pathfinding Framework defines its own set of tags and patches it into RimWorld and a few mods that can add some natural terrain types.
+
+These tags can be utilized to define terrain path costs in MovementDefs. Vanilla tags and tags from other sources are also fully supported. Here is a detailed overview of each terrain tag and the terrains it affects:
+
+### PF_TerrainTag_Gravel
+
+* **Core:** Gravel
+
+* **Alpha Biomes:** AB_Obsidian, AB_SolidifiedLava
+
+* **Biomes! Caverns:** BMT_MagmaAsh, BMT_VolcanicAsh
+
+* **ReGrowth: Core:** RG_DepletedGravel
+
+### PF_TerrainTag_Ground
+
+* **Core:** MarshyTerrain, MossyTerrain, Mud, Soil, SoilRich
+
+* **Alpha Animals:** AA_PollenSoil
+
+* **Alpha Biomes:** AB_CrackedMud, AB_DarkMud, AB_DenseGrass, AB_DenseMud, AB_FertileGrassyFlowerySoil, AB_FertileMud, AB_GrassyFlowerySoil, AB_HardenedGrass, AB_HardenedGrassFertile, AB_LushGrass, AB_MycoticGrass, AB_MycoticSoil, AB_MycoticSoilRich, AB_ParchedEarth, AB_RichCrackedMud, AB_RichSlime, AB_Slime, AB_SlimeGrass, AB_SlimyMud, AB_TarMud, AB_WebbedMarshyTerrain, GU_MossyRed
+
+* **ReGrowth: Core:** RG_AridSoil, RG_AspenSoil, RG_BoilingSoil, RG_BorealSoil, RG_DepletedMossy, RG_DepletedSoil, RG_TemperateSoil, RG_TropicalSoil, RG_TundraSoil
+
+### PF_TerrainTag_Sand
+
+* **Core:** Sand, SoftSand
+
+* **Alpha Animals:** AA_FertilizedSand, AA_SuperiorFertilizedSand
+
+* **Alpha Biomes:** AB_BlackPebbles, AB_FineForsakenSand, AB_FineSand, AB_ForsakenSand, AB_GrassySand, GU_AlienSand, GU_AlienSandFine, GU_RichAlienSand
+
+* **Biomes! Core:** BiomesCore_Pebbles
+
+### PF_TerrainTag_WaterChestDeep
+
+* **Core:** WaterMovingChestDeep
+
+### PF_TerrainTag_WaterDeep
+
+* **Core:** WaterDeep, WaterOceanDeep
+
+* **Biomes! Core:** BiomesCore_WaterAbyssalDeep
+
+### PF_TerrainTag_WaterShallow
+
+* **Core:** Marsh, WaterMovingShallow, WaterOceanShallow, WaterShallow
+
+* **Alpha Biomes:** AB_FertileMarsh, AB_LiquidSlime, GU_RedWaterShallow
+
+* **Dubs Bad Hygiene:** PoolWater
+
+* **Biomes! Core:** BiomesCore_WaterShallowLagoon
+
 ## Additional mod extensions
 Pathfinding Framework also contains some extra mod extensions which implement features useful for pawns with different movement types.
 
