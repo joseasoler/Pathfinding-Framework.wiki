@@ -15,7 +15,7 @@ Pawns can acquire their movement type from various sources. Here's a list of val
 * **Race (`ThingDef`):** The species or race of the pawn dictates its inherent movement behavior.
 * **Hediffs (`HediffDef`):** Any health conditions or body modifications (like bionics or injuries) can alter the pawn's movement abilities.
 * **Worn Apparel (`ThingDef`):** Equipment like clothing or armor can grant special movement capabilities. For instance, wearing flippers might enhance swimming speed.
-* **Life Stage (`LifeStageDef`):** A pawn's age or developmental stage can affect its movement. For example, a juvenile animal might not swim as efficiently as its adult counterpart.
+* **Life Stage (`LifeStageDef`):** A pawn's age or developmental stage can affect its movement. For example, a creature that is aquatic in its early life might eventually become an amphibian or flying animal.
 * **Genes (`GeneDef`, Biotech Only):** Genes can also determine a pawn's movement capabilities.
 
 ### Examples
