@@ -87,7 +87,7 @@ https://github.com/joseasoler/Pathfinding-Framework/blob/main/1.4/Core/Defs/Move
 
 ### XML Structure
 
-```xml
+`xml
 <MovementDef>
   <defName>PREFIX_YOUR_DEF_NAME</defName>
   <priority>VALUE</priority>
@@ -102,7 +102,7 @@ https://github.com/joseasoler/Pathfinding-Framework/blob/main/1.4/Core/Defs/Move
   <penAnimalsDisallowed>BOOLEAN</penAnimalsDisallowed>
   <manhuntersRequireWater>BOOLEAN</manhuntersRequireWater>
 </MovementDef>
-´´´
+´
 
 ### XML fields description
 
