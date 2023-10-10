@@ -1,5 +1,33 @@
 Thank you for your interest on testing and troubleshooting the Pathfinding Framework mod. This guide will provide you with some additional information which will help with testing the mod or identifying potential issues.
 
+## Dev Mode actions
+
+After enabling dev mode, certain actions that are useful for debugging pathfinding become available.
+
+### Draw region / draw region links
+
+![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/8b503e10-4002-4d50-8f6d-87e09f6d1799)
+
+These two vanilla options can be found by clicking on the "open the view settings" debug button at the top of the window, and then filtering by their names. Enabling both of these options will let you visualize the region below the mouse cursor. RimWorld splits each map into different regions, which are used for optimizing pathfinding. Pathfinding Framework makes some changes to region logic and thus this can be helpful when debugging issues.
+
+### Memory usage estimation
+
+![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/5050ceb5-8da8-414d-be2a-26c00ff787b8)
+
+This option can be opened by clicking on the "open debug logging menu" button at the top of the game window and then navigating to Pathfinding Framework > Memory usage estimation. This table estimates the memory used by some of the caches and data structures of the Pathfinding Framework. Although this estimation is not fully accurate, it can be used as a lower bound to the real memory usage.
+
+### Movement costs
+
+![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/32017725-3b7c-492a-abe4-3582d5d972dc)
+
+This table is accessible by selecting the "open debug logging menu" button at the top of the game window and then going to Pathfinding Framework > Movement costs. This table lists the path cost of every terrain in the game for every defined movement type.
+
+
+
+## Mod options
+
+Pathfinding Framework has some mod options intended to help with troubleshooting.
+
 ### Debug log
 
 The debug log can be enabled in the mod options window. When this option is enabled, Pathfinding Framework will be more verbose in its logs, displaying additional information.
@@ -28,4 +56,4 @@ Displays the total path costs for this cell for each movement type currently pre
 
 ![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/8ae27188-6690-44dc-8375-8ec3ad6e9052)
 
-Shows information about the map region to which the current cell belongs. RimWorld splits each map into different regions, which are used for optimizing pathfinding. 
+Shows information about the map region to which the current cell belongs.
