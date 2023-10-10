@@ -1,0 +1,1 @@
+Thank you for your interest on testing and troubleshooting the Pathfinding Framework mod. This guide will provide you with the necessary information and steps to effectively test the mod and identify potential issues.
