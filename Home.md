@@ -114,19 +114,19 @@ https://github.com/joseasoler/Pathfinding-Framework/blob/main/1.4/Core/Defs/Move
 
 * `priority`: Used to choose when two or more movement types are available.
 
-* `tagCosts`: Maps terrain tags to their path costs in this movement type.
+* `tagCosts`: Maps terrain tags to their path costs in this movement type. The `MovementDef` must have at least one entry in this field.
 
-* `defaultCost`: Default cost for terrains not present in other fields.
+* `defaultCost`: Default cost for terrains not present in other fields. This field is optional and defaults to no change.
 
-* `defaultCostAdd`: Value added to default cost for terrains not present in other fields.
+* `defaultCostAdd`: Value added to default cost for terrains not present in other fields. This field is optional and defaults to zero.
 
-* `ignoreSnow`: When set, this movement type will ignore snow path costs.
+* `ignoreSnow`: When set, this movement type will ignore snow path costs. This field is optional and defaults to `false`.
 
-* `ignoreThings`: When set, this movement type will ignore thing path costs except for impassable ones.
+* `ignoreThings`: When set, this movement type will ignore thing path costs except for impassable ones. This field is optional and defaults to `false`.
 
-* `penAnimalsDisallowed`: Marks this movement type as not intended for penned animals.
+* `penAnimalsDisallowed`: Marks this movement type as not intended for penned animals. This field is optional and defaults to `false`.
 
-* `manhuntersRequireWater`: When set, animals with this movement type can only appear as manhunters on world tiles with access to water.
+* `manhuntersRequireWater`: When set, animals with this movement type can only appear as manhunters on world tiles with access to water. This field is optional and defaults to `false`.
 
 ## Available terrain tags
 
@@ -138,51 +138,51 @@ These tags can be utilized to define terrain path costs in MovementDefs. Vanilla
 
 * **Core:** Gravel
 
-* **Alpha Biomes:** AB_Obsidian, AB_SolidifiedLava
+* **Alpha Biomes:** `AB_Obsidian`, `AB_SolidifiedLava`
 
-* **Biomes! Caverns:** BMT_MagmaAsh, BMT_VolcanicAsh
+* **Biomes! Caverns:** `BMT_MagmaAsh`, `BMT_VolcanicAsh`
 
-* **ReGrowth: Core:** RG_DepletedGravel
+* **ReGrowth: Core:** `RG_DepletedGravel`
 
 ### PF_TerrainTag_Ground
 
-* **Core:** MarshyTerrain, MossyTerrain, Mud, Soil, SoilRich
+* **Core:** `MarshyTerrain`, `MossyTerrain`, `Mud`, `Soil`, `SoilRich`
 
-* **Alpha Animals:** AA_PollenSoil
+* **Alpha Animals:** `AA_PollenSoil`
 
-* **Alpha Biomes:** AB_CrackedMud, AB_DarkMud, AB_DenseGrass, AB_DenseMud, AB_FertileGrassyFlowerySoil, AB_FertileMud, AB_GrassyFlowerySoil, AB_HardenedGrass, AB_HardenedGrassFertile, AB_LushGrass, AB_MycoticGrass, AB_MycoticSoil, AB_MycoticSoilRich, AB_ParchedEarth, AB_RichCrackedMud, AB_RichSlime, AB_Slime, AB_SlimeGrass, AB_SlimyMud, AB_TarMud, AB_WebbedMarshyTerrain, GU_MossyRed
+* **Alpha Biomes:** `AB_CrackedMud`, `AB_DarkMud`, `AB_DenseGrass`, `AB_DenseMud`, `AB_FertileGrassyFlowerySoil`, `AB_FertileMud`, `AB_GrassyFlowerySoil`, `AB_HardenedGrass`, `AB_HardenedGrassFertile`, `AB_LushGrass`, `AB_MycoticGrass`, `AB_MycoticSoil`, `AB_MycoticSoilRich`, `AB_ParchedEarth`, `AB_RichCrackedMud`, `AB_RichSlime`, `AB_Slime`, `AB_SlimeGrass`, `AB_SlimyMud`, `AB_TarMud`, `AB_WebbedMarshyTerrain`, `GU_MossyRed`
 
-* **ReGrowth: Core:** RG_AridSoil, RG_AspenSoil, RG_BoilingSoil, RG_BorealSoil, RG_DepletedMossy, RG_DepletedSoil, RG_TemperateSoil, RG_TropicalSoil, RG_TundraSoil
+* **ReGrowth: Core:** `RG_AridSoil`, `RG_AspenSoil`, `RG_BoilingSoil`, `RG_BorealSoil`, `RG_DepletedMossy`, `RG_DepletedSoil`, `RG_TemperateSoil`, `RG_TropicalSoil`, `RG_TundraSoil`
 
 ### PF_TerrainTag_Sand
 
-* **Core:** Sand, SoftSand
+* **Core:** `Sand`, `SoftSand`
 
-* **Alpha Animals:** AA_FertilizedSand, AA_SuperiorFertilizedSand
+* **Alpha Animals:** `AA_FertilizedSand`, `AA_SuperiorFertilizedSand`
 
-* **Alpha Biomes:** AB_BlackPebbles, AB_FineForsakenSand, AB_FineSand, AB_ForsakenSand, AB_GrassySand, GU_AlienSand, GU_AlienSandFine, GU_RichAlienSand
+* **Alpha Biomes:** `AB_BlackPebbles`, `AB_FineForsakenSand`, `AB_FineSand`, `AB_ForsakenSand`, `AB_GrassySand`, `GU_AlienSand`, `GU_AlienSandFine`, `GU_RichAlienSand`
 
-* **Biomes! Core:** BiomesCore_Pebbles
+* **Biomes! Core:** `BiomesCore_Pebbles`
 
 ### PF_TerrainTag_WaterChestDeep
 
-* **Core:** WaterMovingChestDeep
+* **Core:** `WaterMovingChestDeep`
 
 ### PF_TerrainTag_WaterDeep
 
-* **Core:** WaterDeep, WaterOceanDeep
+* **Core:** `WaterDeep`, `WaterOceanDeep`
 
-* **Biomes! Core:** BiomesCore_WaterAbyssalDeep
+* **Biomes! Core:** `BiomesCore_WaterAbyssalDeep`
 
 ### PF_TerrainTag_WaterShallow
 
-* **Core:** Marsh, WaterMovingShallow, WaterOceanShallow, WaterShallow
+* **Core:** `Marsh`, `WaterMovingShallow`, `WaterOceanShallow`, `WaterShallow`
 
-* **Alpha Biomes:** AB_FertileMarsh, AB_LiquidSlime, GU_RedWaterShallow
+* **Alpha Biomes:** `AB_FertileMarsh`, `AB_LiquidSlime`, `GU_RedWaterShallow`
 
-* **Dubs Bad Hygiene:** PoolWater
+* **Dubs Bad Hygiene:** `PoolWater`
 
-* **Biomes! Core:** BiomesCore_WaterShallowLagoon
+* **Biomes! Core:** `BiomesCore_WaterShallowLagoon`
 
 ## Additional mod extensions
 Pathfinding Framework also contains some extra mod extensions which implement features useful for pawns with different movement types.
