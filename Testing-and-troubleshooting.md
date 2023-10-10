@@ -7,3 +7,13 @@ The debug log can be enabled in the mod options window. When this option is enab
 ### Log path not found
 
 If you notice pawns which are just standing and are not able to move, this might happen because pathfinding checks are failing for them. In that case, you can enable the log path not found option in the mod options window. This option should only be enabled when actively troubleshooting issues like the one mentioned, as it will also display the logs on legitimate cases in which it is expected that the pathfinding fails.
+
+### Inspector
+
+The inspector option in the mod settings window enables multiple editors which are useful for understanding what is happening in-game.
+
+#### Path costs inspector
+
+![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/ebc6c202-d691-4b28-a301-6e96c4334c29)
+
+This inspector can be enabled in-game by holding Ctrl+Shift+Q.
