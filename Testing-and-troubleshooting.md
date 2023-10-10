@@ -26,6 +26,12 @@ This table is accessible by selecting the "open debug logging menu" button at th
 
 This option can be found by opening the "open debug logging menu" option at the top of the game window and then selecting Pathfinding Framework > Path grid divergence. This table shows differences between the default path grid calculated by Pathfinding Framework and the vanilla path grid. This table should always be empty, if it has any entries then it is showing that there is a bug.
 
+### Current pawn movement
+
+![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/13b66cd3-9af8-4f2b-9a57-28bafcedce0b)
+
+This table is accessible by selecting the "open debug logging menu" button at the top of the game window and then going to Pathfinding Framework > Current pawn movement. It displays detailed information about the movement type selected for each pawn in every map.
+
 ## Mod options
 
 Pathfinding Framework has some mod options intended to help with troubleshooting.
