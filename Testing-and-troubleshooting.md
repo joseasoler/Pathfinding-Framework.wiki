@@ -21,3 +21,6 @@ This inspector can be enabled in-game by holding Ctrl+Shift+Q and hovering over 
 #### Total movement costs inspector
 
 ![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/b2502be3-9dac-4884-b984-8dc68a5edb20)
+
+Displays the total path costs for this cell for each movement type currently present in the map. It will also show the path costs of the two vanilla path grids, which can be useful to pinpoint issues.
+
