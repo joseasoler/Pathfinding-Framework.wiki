@@ -15,3 +15,7 @@ Each pawn can have a specific movement type assigned to it. This movement type d
 ## How Do I Use It?
 
 You only need to add this mod to your modlist, along with any other mods of your choice that have support for this framework (such as for example mods in the Biomes! series). Pathfinding Framework will then automatically assign appropriate movement types to pawns based on their characteristics, apparel, and other factors.
+
+## Feedback
+
+Feedback and bug reports are very welcome. You can use the issue tracker in the GitHub page of the project, or you can also use the Discord server: https://discord.gg/HB3KyzStgp
