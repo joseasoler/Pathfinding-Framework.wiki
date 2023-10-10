@@ -112,9 +112,9 @@ https://github.com/joseasoler/Pathfinding-Framework/blob/main/1.4/Core/Defs/Move
 
 * `priority`: Used to choose when two or more movement types are available.
 
-* `tagCosts`: Maps terrain tags to their path costs in this movement type. The `MovementDef` must have at least one entry in this field.
+* `tagCosts`: Maps terrain tags to their path costs in this movement type. Path cost values are defined in more detail below. The `MovementDef` must have at least one entry in this field.
 
-* `defaultCost`: Default cost for terrains not present in other fields. This field is optional and defaults to no change.
+* `defaultCost`: Default path cost for terrains not present in other fields. Path cost values are defined in more detail below. This field is optional and defaults to no change.
 
 * `defaultCostAdd`: Value added to default cost for terrains not present in other fields. This field is optional and defaults to zero.
 
@@ -125,6 +125,20 @@ https://github.com/joseasoler/Pathfinding-Framework/blob/main/1.4/Core/Defs/Move
 * `penAnimalsDisallowed`: Marks this movement type as not intended for penned animals. This field is optional and defaults to `false`.
 
 * `manhuntersRequireWater`: When set, animals with this movement type can only appear as manhunters on world tiles with access to water. This field is optional and defaults to `false`.
+
+### Path costs
+
+These values dictate how difficult it is for a pawn to traverse a terrain during pathfinding. Path costs can take any value equal or higher than zero, and less than 10000. High values do not really have an effect in-game and it is recommended to keep them below 500. You can check examples of good numerical values to use by checking the `pathCost`fields of the `TerrainDef` in the game.
+
+There are also certain string values that have special features in-game, as seen in this breakdown:
+
+* **Default:** This value indicates that the default path cost for the terrain should be used. It doesn't impose any additional cost or restriction.
+
+* **Avoid:** This value suggests that the pawn should avoid this terrain if possible. It's not entirely impassable, but the pawn will treat it as a less desirable path.
+
+* **Unsafe:** The pawn considers this terrain to be unsafe. It will never enter unsafe terrain on its own, and it will actively seek safer terrain if it finds itself over unsafe terrain. Unsafe should only be used for terrains that are impassable in vanilla, or for marking all land terrain as unsafe. Other combinations will lead to pathfinding bugs.
+
+* **Impassable:** The terrain is entirely impassable for the pawn. The pawn will not consider this terrain as a valid path under any circumstance. This value should only be used for debugging purposes.
 
 ## Available terrain tags
 
