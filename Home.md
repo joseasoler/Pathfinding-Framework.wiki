@@ -13,8 +13,8 @@ At a given moment, each pawn can be associated with only one movement type. If a
 Pawns can acquire their movement type from various sources. Here's a list of valid sources:
 
 * **Race (`ThingDef`):** The species or race of the pawn dictates its inherent movement behavior.
-* **Hediffs (HediffDef):** Any health conditions or body modifications (like bionics or injuries) can alter the pawn's movement abilities.
-* **Worn Apparel (ThingDef):** Equipment like clothing or armor can grant special movement capabilities. For instance, wearing flippers might enhance swimming speed.
+* **Hediffs (`HediffDef`):** Any health conditions or body modifications (like bionics or injuries) can alter the pawn's movement abilities.
+* **Worn Apparel (`ThingDef`):** Equipment like clothing or armor can grant special movement capabilities. For instance, wearing flippers might enhance swimming speed.
 * **Life Stage (`LifeStageDef`):** A pawn's age or developmental stage can affect its movement. For example, a juvenile animal might not swim as efficiently as its adult counterpart.
 * **Genes (`GeneDef`, Biotech Only):** Genes can also determine a pawn's movement capabilities.
 
@@ -38,34 +38,42 @@ The Pathfinding Framework comes with predefined movement types intended to cover
 
 ### Terrestrial (PF_Movement_Terrestrial)
 
-Priority: 0
+**Priority:** 0
+
 Terrestrial creatures are adapted to move on land. They can cross shallow water, but deeper bodies of water present a challenge to them.
 
 ### Aquatic (PF_Movement_Aquatic)
 
-Priority: 1000
+**Priority:** 1000
+
 Aquatic creatures can swim through deep water with ease, but are helpless on land.
-Special Notes:
+
+**Notes:**
 * Pawns with this movement type cannot be kept in pens.
 * Pawns with this movement type will only spawn in areas with access to water.
 
 ### Amphibious (PF_Movement_Amphibious)
 
-Priority: 2000
+**Priority:** 2000
+
 Amphibious creatures can move easily on both water and land.
 
 ### Drilling (PF_Movement_Drilling)
 
-Priority: 3000
+**Priority:** 3000
+
 Drilling creatures dig through soil and sand but avoid moving over rock or water.
-Special Notes:
+
+**Notes:**
 * Pawns with this movement type cannot be kept in pens.
 
 ### Flying (PF_Movement_Flying)
 
-Priority: 10000
+**Priority:** 10000
+
 Flying creatures can hover over most obstacles.
-Special Notes:
+
+**Notes:**
 * Pawns with this movement type cannot be kept in pens.
 * Pawns with this movement type can ignore snow and other things on their path.
 
