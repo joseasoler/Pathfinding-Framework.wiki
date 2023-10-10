@@ -1,6 +1,9 @@
 Thank you for your interest on testing and troubleshooting the Pathfinding Framework mod. This guide will provide you with some additional information which will help with testing the mod or identifying potential issues.
 
-# Mod options
+### Debug log
 
-![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/a77ae22f-6692-44cc-9d19-0b99728dbdac)
+The debug log can be enabled in the mod options window. When this option is enabled, Pathfinding Framework will be more verbose in its logs, displaying additional information.
 
+### Log path not found
+
+If you notice pawns which are just standing and are not able to move, this might happen because pathfinding checks are failing for them. In that case, you can enable the log path not found option in the mod options window. This option should only be enabled when actively troubleshooting issues like the one mentioned, as it will also display the logs on legitimate cases in which it is expected that the pathfinding fails.
