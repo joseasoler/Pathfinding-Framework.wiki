@@ -146,13 +146,19 @@ These tags can be utilized to define terrain path costs in MovementDefs. Vanilla
 
 ### PF_TerrainTag_Ground
 
-* **Core:** `MarshyTerrain`, `MossyTerrain`, `Mud`, `Soil`, `SoilRich`
+* **Core:** `MossyTerrain`, `Soil`, `SoilRich`
 
 * **Alpha Animals:** `AA_PollenSoil`
 
-* **Alpha Biomes:** `AB_CrackedMud`, `AB_DarkMud`, `AB_DenseGrass`, `AB_DenseMud`, `AB_FertileGrassyFlowerySoil`, `AB_FertileMud`, `AB_GrassyFlowerySoil`, `AB_HardenedGrass`, `AB_HardenedGrassFertile`, `AB_LushGrass`, `AB_MycoticGrass`, `AB_MycoticSoil`, `AB_MycoticSoilRich`, `AB_ParchedEarth`, `AB_RichCrackedMud`, `AB_RichSlime`, `AB_Slime`, `AB_SlimeGrass`, `AB_SlimyMud`, `AB_TarMud`, `AB_WebbedMarshyTerrain`, `GU_MossyRed`
+* **Alpha Biomes:** `AB_DenseGrass`, `AB_FertileGrassyFlowerySoil`, `AB_GrassyFlowerySoil`, `AB_HardenedGrass`, `AB_HardenedGrassFertile`, `AB_LushGrass`, `AB_MycoticGrass`, `AB_MycoticSoil`, `AB_MycoticSoilRich`, `AB_ParchedEarth`, `GU_MossyRed`
 
 * **ReGrowth: Core:** `RG_AridSoil`, `RG_AspenSoil`, `RG_BoilingSoil`, `RG_BorealSoil`, `RG_DepletedMossy`, `RG_DepletedSoil`, `RG_TemperateSoil`, `RG_TropicalSoil`, `RG_TundraSoil`
+
+### PF_TerrainTag_Mud
+
+* **Core:** `MarshyTerrain`, `Mud`
+
+* **Alpha Biomes:** `AB_CrackedMud`, `AB_DarkMud`, `AB_DenseMud`, `AB_FertileMud`, `AB_RichCrackedMud`, `AB_RichSlime`, `AB_Slime`, `AB_SlimeGrass`, `AB_SlimyMud`, `AB_TarMud`, `AB_WebbedMarshyTerrain`
 
 ### PF_TerrainTag_Sand
 
