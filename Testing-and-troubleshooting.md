@@ -22,7 +22,9 @@ This option can be opened by clicking on the "open debug logging menu" button at
 
 This table is accessible by selecting the "open debug logging menu" button at the top of the game window and then going to Pathfinding Framework > Movement costs. This table lists the path cost of every terrain in the game for every defined movement type.
 
+### Path grid divergence
 
+This option can be found by opening the "open debug logging menu" option at the top of the game window and then selecting Pathfinding Framework > Path grid divergence. This table shows differences between the default path grid calculated by Pathfinding Framework and the vanilla path grid. This table should always be empty, if it has any entries then it is showing that there is a bug.
 
 ## Mod options
 
