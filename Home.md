@@ -106,17 +106,27 @@ https://github.com/joseasoler/Pathfinding-Framework/blob/main/1.4/Core/Defs/Move
 
 ### XML fields description
 
-defName: The unique identifier for the movement type.
-label: A user-friendly name for the movement type.
-description: A brief description of the movement type.
-priority: Used to choose when two or more movement types are available.
-tagCosts: Maps terrain tags to their path costs in this movement type.
-defaultCost: Default cost for terrains not present in other fields.
-defaultCostAdd: Value added to default cost for terrains not present in other fields.
-ignoreSnow: When set, this movement type will ignore snow path costs.
-ignoreThings: When set, this movement type will ignore thing path costs except for impassable ones.
-penAnimalsDisallowed: Marks this movement type as not intended for penned animals.
-manhuntersRequireWater: When set, animals with this movement type can only appear as manhunters on world tiles with access to water.
+* `defName`: The unique identifier for the movement type.
+
+* `label`: A user-friendly name for the movement type.
+
+* `description`: A brief description of the movement type.
+
+* `priority`: Used to choose when two or more movement types are available.
+
+* `tagCosts`: Maps terrain tags to their path costs in this movement type.
+
+* `defaultCost`: Default cost for terrains not present in other fields.
+
+* `defaultCostAdd`: Value added to default cost for terrains not present in other fields.
+
+* `ignoreSnow`: When set, this movement type will ignore snow path costs.
+
+* `ignoreThings`: When set, this movement type will ignore thing path costs except for impassable ones.
+
+* `penAnimalsDisallowed`: Marks this movement type as not intended for penned animals.
+
+* `manhuntersRequireWater`: When set, animals with this movement type can only appear as manhunters on world tiles with access to water.
 
 ## Additional mod extensions
 Pathfinding Framework also contains some extra mod extensions which implement features useful for pawns with different movement types.
@@ -131,11 +141,14 @@ https://github.com/biomes-team/BiomesIslands/blob/new_pathfinding_code/1.4/Defs/
 
 #### XML fields description
 
-locomotionUrgencies: List of urgencies that will be affected by this extension. Valid values are, in order from slower to fastest, Amble, Walk, Jog and Sprint.
-moveSpeedMultiplier: A multiplier that adjusts the pawn’s movement speed while it is moving at one of the chosen locomotion urgencies.
-graphicData: Contains graphical data for the pawn when this locomotion extension is active.
+* `locomotionUrgencies`: List of urgencies that will be affected by this extension. Valid values are, in order from slower to fastest, Amble, Walk, Jog and Sprint.
+
+* `moveSpeedMultiplier`: A multiplier that adjusts the pawn’s movement speed while it is moving at one of the chosen locomotion urgencies.
+
+* `graphicData`: Contains graphical data for the pawn when this locomotion extension is active.
 
 ### TerrainTagGraphicExtension
+
 Pawns with this extension can change their graphic depending on the terrain tag they are on. This can be used to make aquatic creatures have a different submerged graphic when they are swimming in deeper waters, or give digging creatures a special underground sprite when they are moving through sand.
 
 #### Examples
@@ -144,6 +157,6 @@ https://github.com/biomes-team/BiomesIslands/blob/new_pathfinding_code/1.4/Defs/
 
 #### XML fields description
 
-terrainTags: List of terrain tags that will trigger a graphics change.
-graphicData: Contains graphical data for the pawn when it is over a terrain with one of the defined tags. DrawSize and shader will be taken from the pawn's original graphic.
+* `terrainTags`: List of terrain tags that will trigger a graphics change.
 
+* `graphicData`: Contains graphical data for the pawn when it is over a terrain with one of the defined tags. DrawSize and shader will be taken from the pawn's original graphic.
