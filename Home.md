@@ -199,9 +199,9 @@ https://github.com/biomes-team/BiomesIslands/blob/new_pathfinding_code/1.4/Defs/
 
 * `locomotionUrgencies`: List of urgencies that will be affected by this extension. Valid values are, in order from slower to fastest, Amble, Walk, Jog and Sprint.
 
-* `moveSpeedMultiplier`: A multiplier that adjusts the pawn’s movement speed while it is moving at one of the chosen locomotion urgencies.
+* `moveSpeedMultiplier`: A multiplier that adjusts the pawn’s movement speed while it is moving at one of the chosen locomotion urgencies. This field is optional and defaults to `1.0`.
 
-* `graphicData`: Contains graphical data for the pawn when this locomotion extension is active.
+* `graphicData`: Contains graphical data for the pawn when this locomotion extension is active. This field is optional.
 
 ### TerrainTagGraphicExtension
 
