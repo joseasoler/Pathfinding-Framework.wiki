@@ -4,9 +4,13 @@ Ever wished your colonists in RimWorld could do more than just walk? With the Pa
 
 Movement types define how a pawn can move across different terrains. In the base game, pawns primarily walk on land and can cross shallow water. But with the Pathfinding Framework, pawns can have unique movement abilities, like swimming through deep water, flying over obstacles, or even burrowing underground!
 
+![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/601def28-0d61-4328-b4c7-a1a45d419edd)
+
 ## How Does It Work?
 
 Each pawn can have a specific movement type assigned to it. This movement type dictates how the pawn will navigate the world.
+
+![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/f46ac41c-b7b1-4fda-bda8-388d7a6d4f94)
 
 ## How Do I Use It?
 
