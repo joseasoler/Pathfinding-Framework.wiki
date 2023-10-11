@@ -18,6 +18,10 @@ Each pawn can have a specific movement type assigned to it. This movement type d
 
 ![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/f46ac41c-b7b1-4fda-bda8-388d7a6d4f94)
 
+By default, all pawns have the terrestrial movement type, which is equivalent to vanilla movement. Certain animals and races (such as whales or seagulls in Biomes! Islands) might inherently get a new movement type. It is also possible to have apparel, health conditions, bionics or genes (with Biotech) granting new movement types to your pawns.
+
+![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/fdd5804b-c5c7-49bf-9aa1-17a32bbf86b3)
+
 ## How Do I Use It?
 
 You only need to add this mod to your modlist, along with any other mods of your choice that have support for this framework (such as for example mods in the Biomes! series). Pathfinding Framework will then automatically assign appropriate movement types to pawns based on their characteristics, apparel, and other factors.
