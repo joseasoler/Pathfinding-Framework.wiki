@@ -12,6 +12,9 @@ After enabling dev mode, certain actions that are useful for debugging pathfindi
 
 It is possible to arbitrarily assign any movement type to any pawn. To do this you need to select the pawn, click on the Health tab, click on the Add Hediff option, filter for the movement type you need, select it, and then select (no body part). The newly added hediff will grant the corresponding movement type to the pawn.
 
+![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/5f45d619-cb14-451f-9087-2d05d35e5899)
+
+
 Keep in mind that movement types have [different priorities](https://github.com/joseasoler/Pathfinding-Framework/wiki/Modding#note-on-prioritization) so if the pawn already has a movement type with higher priority than the one you are adding, you will not notice any changes.
 
 ### Draw region / draw region links
