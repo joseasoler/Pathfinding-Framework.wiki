@@ -1,7 +1,9 @@
 Ever wished your colonists in RimWorld could do more than just walk? With the Pathfinding Framework mod, they can! The mod introduces a variety of new movement types, allowing pawns to move across the world in entirely new ways.
 
 **Documentation for modders:** https://github.com/joseasoler/Pathfinding-Framework/wiki/Modding
+
 **Testing and troubleshooting:** https://github.com/joseasoler/Pathfinding-Framework/wiki/Testing-and-troubleshooting
+
 **Discord server:** https://discord.gg/HB3KyzStgp
 
 ## What are Movement Types?
