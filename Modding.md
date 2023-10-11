@@ -52,6 +52,14 @@ Aquatic creatures can swim through deep water with ease, but are helpless on lan
 * Pawns with this movement type cannot be kept in pens.
 * Pawns with this movement type will only spawn in areas with access to water.
 
+### Magmatic (PF_Movement_Magmatic)
+
+**Priority:** 1500
+
+Magmatic creatures can traverse land and deftly swim through lava. However, they instinctively avoid water.
+
+**Notes:** Currently this movement type is only enabled with (and only supports) the following mods: Alpha Biomes, Biomes! Core and ReGrowth: Core. Please make a feature request if you find an unsupported mod.
+
 ### Amphibious (PF_Movement_Amphibious)
 
 **Priority:** 2000
