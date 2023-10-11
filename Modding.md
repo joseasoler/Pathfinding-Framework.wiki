@@ -146,7 +146,23 @@ There are also certain string values that have special features in-game, as seen
 
 Terrain tags are used to categorize different terrains based on their characteristics. Since vanilla tags for natural terrains are not entirely appropriate for pathfinding purposes, Pathfinding Framework defines its own set of tags and patches it into RimWorld and a few mods that can add some natural terrain types.
 
-These tags can be utilized to define terrain path costs in MovementDefs. Vanilla tags and tags from other sources are also fully supported. You can find out all existing terrain tags (both from PF and from other sources) by using the [terrain tags debug output](https://github.com/joseasoler/Pathfinding-Framework/wiki/Testing-and-troubleshooting#terrain-tags) option in-game.
+These tags can be utilized to define terrain path costs in MovementDefs. Vanilla tags and tags from other sources are also fully supported. Here is an overview of each terrain tag added by the framework and the vanilla terrains it affects. For brevity, mods with additional terrains supported by Pathfinding Framework are not listed here.
+
+* **PF_TerrainTag_Gravel:** `Gravel`
+
+* **PF_TerrainTag_Ground:** `MossyTerrain`, `Soil`, `SoilRich`
+
+* **PF_TerrainTag_Mud:** `MarshyTerrain`, `Mud`
+
+* **PF_TerrainTag_Sand:** `Sand`, `SoftSand`
+
+* **PF_TerrainTag_WaterChestDeep:** `WaterMovingChestDeep`
+
+* **PF_TerrainTag_WaterDeep:** `WaterDeep`, `WaterOceanDeep`
+
+* **PF_TerrainTag_WaterShallow:** `Marsh`, `WaterMovingShallow`, `WaterOceanShallow`, `WaterShallow`
+
+You can find out all existing terrain tags (both from PF and from other sources) by using the [terrain tags debug output](https://github.com/joseasoler/Pathfinding-Framework/wiki/Testing-and-troubleshooting#terrain-tags) option in-game.
 
 ## Additional mod extensions
 Pathfinding Framework also contains some extra mod extensions which implement features useful for pawns with different movement types.
