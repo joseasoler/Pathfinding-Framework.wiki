@@ -1,5 +1,8 @@
 Ever wished your colonists in RimWorld could do more than just walk? With the Pathfinding Framework mod, they can! The mod introduces a variety of new movement types, allowing pawns to move across the world in entirely new ways.
 
+**Documentation for modders:** https://github.com/joseasoler/Pathfinding-Framework/wiki/Modding
+**Testing and troubleshooting:** https://github.com/joseasoler/Pathfinding-Framework/wiki/Testing-and-troubleshooting
+
 ## What are Movement Types?
 
 Movement types define how a pawn can move across different terrains. In the base game, pawns primarily walk on land and can cross shallow water. But with the Pathfinding Framework, pawns can have unique movement abilities, like swimming through deep water, flying over obstacles, or even burrowing underground!
