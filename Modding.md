@@ -1,5 +1,7 @@
 Pathfinding Framework is a mod for RimWorld that expands the pathfinding capabilities of pawns by allowing them to move using various movement types beyond just terrestrial movement. It aims to make these features available for the entire modding community, and this guide is meant as a quick introduction to the features in the framework. If you want to discuss it more or would like to ask questions, feel free to join the Discord server: https://discord.gg/HB3KyzStgp
 
+You can find some useful commands and options in the [Testing and troubleshooting](https://github.com/joseasoler/Pathfinding-Framework/wiki/Testing-and-troubleshooting#terrain-tags) page of the wiki.
+
 ## Assigning Movement Types to Pawns
 
 This section provides guidelines on assigning movement types to pawns. The movement types included in PF can be found below in the [Predefined movement types](#predefined-movement-types) section.
