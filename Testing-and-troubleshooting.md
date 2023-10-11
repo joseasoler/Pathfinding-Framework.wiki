@@ -36,6 +36,12 @@ This option can be found by opening the "open debug logging menu" option at the 
 
 This table is accessible by selecting the "open debug logging menu" button at the top of the game window and then going to Pathfinding Framework > Current pawn movement. It displays detailed information about the movement type selected for each pawn in every map.
 
+### Terrain tags
+
+![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/25ded238-d8af-418b-b71b-29e01e061170)
+
+Shows every terrain tag in the game, the `TerrainDefs` it is associated with, and the package id of each `TerrainDef`. Can be found by selecting the "open debug logging menu" button at the top of the game window and then Pathfinding Framework > Terrain tags. 
+
 ## Mod options
 
 Pathfinding Framework has some mod options intended to help with troubleshooting.
