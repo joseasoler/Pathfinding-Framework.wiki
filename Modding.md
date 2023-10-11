@@ -2,7 +2,7 @@ Pathfinding Framework is a mod for RimWorld that expands the pathfinding capabil
 
 ## Assigning Movement Types to Pawns
 
-This section provides guidelines on assigning movement types to pawns.
+This section provides guidelines on assigning movement types to pawns. The movement types included in PF can be found below in the [Predefined movement types](#predefined-movement-types) section.
 
 ### Single Movement Type Restriction
 At a given moment, each pawn can be associated with only one movement type. If a pawn receives movement types from multiple sources, the framework will select the type with the highest priority.
