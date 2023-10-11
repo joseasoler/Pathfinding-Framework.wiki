@@ -26,6 +26,10 @@ By default, all pawns have the terrestrial movement type, which is equivalent to
 
 You only need to add this mod to your modlist, along with any other mods of your choice that have support for this framework (such as for example mods in the Biomes! series). Pathfinding Framework will then automatically assign appropriate movement types to pawns based on their characteristics, apparel, and other factors.
 
+The framework also adds an optional feature which can be turned on in the mod settings window. If "non-flammable pawns ignore fire" is enabled, mechanoids and other creatures which cannot burn will move through active fires and ignore them.
+
+![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/0caf6b4f-0ec6-4906-bc5c-541bc293a349)
+
 ## Feedback
 
 Feedback and bug reports are very welcome. You can use the issue tracker in the GitHub page of the project, or you can also use the Discord server: https://discord.gg/HB3KyzStgp
