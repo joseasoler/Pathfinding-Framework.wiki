@@ -2,6 +2,7 @@ Ever wished your colonists in RimWorld could do more than just walk? With the Pa
 
 **Documentation for modders:** https://github.com/joseasoler/Pathfinding-Framework/wiki/Modding
 **Testing and troubleshooting:** https://github.com/joseasoler/Pathfinding-Framework/wiki/Testing-and-troubleshooting
+**Discord server:** https://discord.gg/HB3KyzStgp
 
 ## What are Movement Types?
 
