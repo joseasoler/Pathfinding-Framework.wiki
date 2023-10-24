@@ -189,7 +189,7 @@ https://github.com/biomes-team/BiomesIslands/blob/new_pathfinding_code/1.4/Defs/
 
 * `moveSpeedMultiplier`: A multiplier that adjusts the pawn’s movement speed while it is moving at one of the chosen locomotion urgencies. This field is optional and defaults to `1.0`.
 
-* `graphicData`: Contains graphical data for the pawn when this locomotion extension is active. This field is optional.
+* `bodyGraphicData`: Contains graphical data for the pawn when this locomotion extension is active. This field is optional.
 
 ### TerrainTagGraphicExtension
 
@@ -203,4 +203,4 @@ https://github.com/biomes-team/BiomesIslands/blob/new_pathfinding_code/1.4/Defs/
 
 * `terrainTags`: List of terrain tags that will trigger a graphics change.
 
-* `graphicData`: Contains graphical data for the pawn when it is over a terrain with one of the defined tags. DrawSize and shader will be taken from the pawn's original graphic.
+* `bodyGraphicData`: Contains graphical data for the pawn when it is over a terrain with one of the defined tags. DrawSize and shader will be taken from the pawn's original graphic.
