@@ -177,7 +177,7 @@ Pathfinding Framework also contains some extra mod extensions which implement fe
 
 ### LocomotionExtension
 
-When the pawn is moving at one of the listed locomotion types, it is possible to apply a movement speed multiplier or a graphics change. This extension is mostly thought for flying creatures, which are far faster and might flap their wings while flying.
+When the pawn is moving at one of the listed locomotion types, it is possible to apply a movement speed multiplier or a graphics change. This extension is mostly thought for flying creatures, which are far faster and might flap their wings while flying. This extension must be placed in the `PawnKindDef` of the pawn.
 
 #### Examples
 
@@ -193,7 +193,7 @@ https://github.com/biomes-team/BiomesIslands/blob/new_pathfinding_code/1.4/Defs/
 
 ### TerrainTagGraphicExtension
 
-Pawns with this extension can change their graphic depending on the terrain tag they are on. This can be used to make aquatic creatures have a different submerged graphic when they are swimming in deeper waters, or give digging creatures a special underground sprite when they are moving through sand.
+Pawns with this extension can change their graphic depending on the terrain tag they are on. This can be used to make aquatic creatures have a different submerged graphic when they are swimming in deeper waters, or give digging creatures a special underground sprite when they are moving through sand. This extension must be placed in the `PawnKindDef` of the pawn.
 
 #### Examples
 
