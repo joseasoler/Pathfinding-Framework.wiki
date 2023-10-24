@@ -175,13 +175,23 @@ You can find out all existing terrain tags (both from PF and from other sources)
 ## Additional mod extensions
 Pathfinding Framework also contains some extra mod extensions which implement features useful for pawns with different movement types.
 
-### LocomotionExtension
+### LocomotionMovementExtension
 
-When the pawn is moving at one of the listed locomotion types, it is possible to apply a movement speed multiplier or a graphics change. This extension is mostly thought for flying creatures, which are far faster and might flap their wings while flying. This extension must be placed in the `PawnKindDef` of the pawn.
+Applies a movement speed multiplier when the pawn is moving at one of the listed locomotion types. The valid locomotion types, ordered from slower to faster, are `Amble`, `Walk`, `Jog` and `Sprint. One potential use of this extension is making flying creatures move faster when they are using one of the faster modes, making them faster as they fly. This extension must be placed in the `PawnKindDef` of the pawn.
 
-#### Examples
+#### Example
 
-https://github.com/biomes-team/BiomesIslands/blob/new_pathfinding_code/1.4/Defs/ThingDefs_Races/BiomesIslands_Races_Birds.xml#L236
+```xml
+<modExtensions>
+	<li Class="PathfindingFramework.LocomotionMovementExtension">
+		<locomotionUrgencies>
+			<li>Jog</li>
+			<li>Sprint</li>
+		</locomotionUrgencies>
+		<moveSpeedMultiplier>4</moveSpeedMultiplier>
+	</li>
+</modExtensions>
+```
 
 #### XML fields description
 
