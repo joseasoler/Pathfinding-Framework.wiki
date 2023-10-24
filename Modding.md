@@ -204,7 +204,7 @@ Applies a graphic change when the pawn is moving at one of the listed locomotion
 
 * `locomotionUrgencies`: List of urgencies that will be affected by this extension. The valid locomotion types, ordered from slower to faster, are `Amble`, `Walk`, `Jog` and `Sprint`. 
 
-* `bodyGraphicData`: Graphical data used for the pawn when this locomotion extension is active.
+* `bodyGraphicData`: Contains graphical data for the pawn when it is over a terrain with one of the defined tags. DrawSize and shader will be taken from the pawn's original graphic.
 
 * `alternateGraphics`: List of graphical data. It must have the same number of elements as the parent `PawnKindDef` or it will be ignored.
 
@@ -234,14 +234,34 @@ Applies a movement speed multiplier when the pawn is moving at one of the listed
 
 ### TerrainTagGraphicExtension
 
-Pawns with this extension can change their graphic depending on the terrain tag they are on. This can be used to make aquatic creatures have a different submerged graphic when they are swimming in deeper waters, or give digging creatures a special underground sprite when they are moving through sand. This extension must be placed in the `PawnKindDef` of the pawn.
+Pawns with this extension can change their graphic depending on the terrain tag they are on. This can be used to make amphibious creatures have a different submerged graphic when they are swimming, or give digging creatures a special underground sprite when they are moving through sand. This extension must be placed in the `PawnKindDef` of the pawn, and is incompatible with human-like pawns. This extension assumes that the PawnKindDef has the same graphics for all of its life stages.
 
 #### Examples
 
-https://github.com/biomes-team/BiomesIslands/blob/new_pathfinding_code/1.4/Defs/ThingDefs_Races/BiomesIslands_Races_Aquatic.xml#L117
+```xml
+<modExtensions>
+	<li Class="PathfindingFramework.TerrainTagGraphicExtension">
+		<terrainTags>
+			<li>PF_TerrainTag_WaterShallow</li>
+			<li>PF_TerrainTag_WaterChest</li>
+			<li>PF_TerrainTag_WaterDeep</li>
+		</terrainTags>
+		<bodyGraphicData>
+			<texPath>BMT_Prehistoric/Aquatic/Thalattosuchus/ThalattosuchusSubmergedA</texPath>
+		</bodyGraphicData>
+		<alternateGraphics>
+			<li>
+				<texPath>BMT_Prehistoric/Aquatic/Thalattosuchus/ThalattosuchusSubmergedB</texPath>
+			</li>
+		</alternateGraphics>
+	</li>
+</modExtensions>
+```
 
 #### XML fields description
 
 * `terrainTags`: List of terrain tags that will trigger a graphics change.
 
 * `bodyGraphicData`: Contains graphical data for the pawn when it is over a terrain with one of the defined tags. DrawSize and shader will be taken from the pawn's original graphic.
+
+* `alternateGraphics`: List of graphical data. It must have the same number of elements as the parent `PawnKindDef` or it will be ignored.
