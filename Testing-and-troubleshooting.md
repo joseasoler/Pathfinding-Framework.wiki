@@ -20,7 +20,7 @@ Keep in mind that movement types have [different priorities](https://github.com/
 
 ![image](https://github.com/joseasoler/Pathfinding-Framework/assets/3092211/8b503e10-4002-4d50-8f6d-87e09f6d1799)
 
-These two vanilla options can be found by clicking on the "open the view settings" debug button at the top of the window, and then filtering by their names. Enabling both of these options will let you visualize the region below the mouse cursor. RimWorld splits each map into different regions, which are used for optimizing pathfinding. Pathfinding Framework makes some changes to region logic and thus this can be helpful when debugging issues.
+These two vanilla options can be found by clicking on the "open the view settings" debug button at the top of the window, and then filtering by their names. Enabling both of these options will let you visualize the region below the mouse cursor. RimWorld splits the cells of map into different regions. These regions are connected through them with region links. Regions and region links are used for region pathfinding. Pathfinding Framework makes some changes to region generation and traversal logic and thus these debug options can be helpful when debugging issues.
 
 ### Memory usage estimation
 
