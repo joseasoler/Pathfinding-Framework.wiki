@@ -175,9 +175,42 @@ You can find out all existing terrain tags (both from PF and from other sources)
 ## Additional mod extensions
 Pathfinding Framework also contains some extra mod extensions which implement features useful for pawns with different movement types.
 
+### LocomotionGraphicExtension
+
+Applies a graphic change when the pawn is moving at one of the listed locomotion types. One use of this extension is making flying creatures change their graphic when they move fast, to make them flap their wings. This extension must be placed in the `PawnKindDef` of the pawn, and is incompatible with human-like pawns. This extension assumes that the PawnKindDef has the same graphics for all of its life stages.
+
+#### Example
+
+```xml
+<modExtensions>
+	<li Class="PathfindingFramework.LocomotionGraphicExtension">
+		<locomotionUrgencies>
+			<li>Jog</li>
+			<li>Sprint</li>
+		</locomotionUrgencies>
+		<bodyGraphicData>
+			<texPath>BiomesIslands_Things/Pawn/Animal/Seagull/SeagullFlying</texPath>
+		</bodyGraphicData>
+		<alternateGraphics>
+			<li>
+				<texPath>BMT_Prehistoric/Aquatic/Thalattosuchus/SeagullFlyingB</texPath>
+			</li>
+		</alternateGraphics>
+	</li>
+</modExtensions>
+```
+
+#### XML fields description
+
+* `locomotionUrgencies`: List of urgencies that will be affected by this extension. The valid locomotion types, ordered from slower to faster, are `Amble`, `Walk`, `Jog` and `Sprint`. 
+
+* `bodyGraphicData`: Graphical data used for the pawn when this locomotion extension is active.
+
+* `alternateGraphics`: List of graphical data. It must have the same number of elements as the parent `PawnKindDef` or it will be ignored.
+
 ### LocomotionMovementExtension
 
-Applies a movement speed multiplier when the pawn is moving at one of the listed locomotion types. The valid locomotion types, ordered from slower to faster, are `Amble`, `Walk`, `Jog` and `Sprint. One potential use of this extension is making flying creatures move faster when they are using one of the faster modes, making them faster as they fly. This extension must be placed in the `PawnKindDef` of the pawn.
+Applies a movement speed multiplier when the pawn is moving at one of the listed locomotion types. One potential use of this extension is making flying creatures move faster when they are using one of the faster modes, making them faster as they fly. This extension must be placed in the `PawnKindDef` of the pawn.
 
 #### Example
 
@@ -195,11 +228,9 @@ Applies a movement speed multiplier when the pawn is moving at one of the listed
 
 #### XML fields description
 
-* `locomotionUrgencies`: List of urgencies that will be affected by this extension. Valid values are, in order from slower to fastest, Amble, Walk, Jog and Sprint.
+* `locomotionUrgencies`: List of urgencies that will be affected by this extension. The valid locomotion types, ordered from slower to faster, are `Amble`, `Walk`, `Jog` and `Sprint`. 
 
-* `moveSpeedMultiplier`: A multiplier that adjusts the pawn’s movement speed while it is moving at one of the chosen locomotion urgencies. This field is optional and defaults to `1.0`.
-
-* `bodyGraphicData`: Contains graphical data for the pawn when this locomotion extension is active. This field is optional.
+* `moveSpeedMultiplier`: A multiplier that adjusts the pawn’s movement speed while it is moving at one of the chosen locomotion urgencies. Must be smaller or greater than `1.0`.
 
 ### TerrainTagGraphicExtension
 
