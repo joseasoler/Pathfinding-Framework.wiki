@@ -75,6 +75,13 @@ Drilling creatures dig through soil and sand but avoid moving over rock or water
 **Notes:**
 * Pawns with this movement type cannot be kept in pens.
 
+
+### Digging(PF_Movement_Digging)
+
+**Priority:** 4000
+
+Digger creatures can move faster through sand and soil, but otherwise move as normal terrestrial creatures.
+
 ### Flying (PF_Movement_Flying)
 
 **Priority:** 10000
