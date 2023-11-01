@@ -38,25 +38,28 @@ The Pathfinding Framework comes with predefined movement types intended to cover
 
 ### Terrestrial (PF_Movement_Terrestrial)
 
-**Priority:** 0
+**Priority:** 1000
 
-Terrestrial creatures are adapted to move on land. They can cross shallow water, but deeper bodies of water present a challenge to them.
+Adapted for land, these creatures navigate solid terrains with ease. While they can wade through shallow waters, deeper expanses prove challenging.
+
+**Notes:**
+* This movement type is equivalent to the movement type used by all pawns in vanilla when Pathfinding Framework is not present. With Pathfinding Framework, all pawns use this movement type by default unless they are assigned another one.
 
 ### Aquatic (PF_Movement_Aquatic)
 
-**Priority:** 1000
+**Priority:** 0
 
-Aquatic creatures can swim through deep water with ease, but are helpless on land.
+Aquatic creatures swim effortlessly through all bodies of water. However, they find themselves out of their element on land.
 
 **Notes:**
+* If this movement type is assigned to human-like pawns, they will be unable to perform most of the actions expected from a colonist, as most benches cannot be placed in water.
 * Pawns with this movement type cannot be kept in pens.
 * Pawns with this movement type will only spawn in areas with access to water.
 
 ### Magmatic (PF_Movement_Magmatic)
 
 **Priority:** 1500
-
-Magmatic creatures can traverse land and deftly swim through lava. However, they instinctively avoid water.
+Born of fire and earth, these creatures roam the land and swim through molten lava with ease, yet they have an innate aversion to water.
 
 **Notes:** Currently this movement type is only enabled with (and only supports) the following mods: Alpha Biomes, Biomes! Core and ReGrowth: Core. Please make a feature request if you find an unsupported mod.
 
@@ -64,29 +67,28 @@ Magmatic creatures can traverse land and deftly swim through lava. However, they
 
 **Priority:** 2000
 
-Amphibious creatures can move easily on both water and land.
+Equally at home in water and on land, these versatile creatures transition seamlessly between aquatic and terrestrial environments.
 
 ### Drilling (PF_Movement_Drilling)
 
 **Priority:** 3000
 
-Drilling creatures dig through soil and sand but avoid moving over rock or water.
+Subterranean navigators, these creatures burrow through soil and sand. However, they steer clear of rocky terrains and water surfaces.
 
 **Notes:**
 * Pawns with this movement type cannot be kept in pens.
-
 
 ### Digging(PF_Movement_Digging)
 
 **Priority:** 4000
 
-Digger creatures can move faster through sand and soil, but otherwise move as normal terrestrial creatures.
+Specialized for rapid movement beneath the surface, these creatures excel in sand and soil. On other terrains, they move similarly to their terrestrial counterparts.
 
 ### Flying (PF_Movement_Flying)
 
 **Priority:** 10000
 
-Flying creatures can hover over most obstacles.
+Soaring above obstacles, these creatures have the skies as their domain, hovering gracefully over varied landscapes.
 
 **Notes:**
 * Pawns with this movement type cannot be kept in pens.
@@ -94,7 +96,9 @@ Flying creatures can hover over most obstacles.
 
 ## Defining new movement types
 
-`MovementDef` is used to define a set of custom path costs and rules that dictate how pawns assigned to this movement type can move across the map. The XML structure allows modders to specify the behavior and costs associated with different terrains and conditions for a given movement type. For performance reasons, it is recommended to minimize the number of movement type definitions. If you feel that the movement type you want to add could be used in some other mods, please suggest it for inclusion in the framework.
+`MovementDef` is used to define a set of custom path costs and rules that dictate how pawns assigned to this movement type can move across the map. The XML structure allows modders to specify the behavior and costs associated with different terrains and conditions for a given movement type.
+
+For performance reasons, it is recommended to minimize the number of movement type definitions. If you feel that the movement type you want to add could be used in some other mods, please suggest it for inclusion in the framework.
 
 ### Examples
 
@@ -153,7 +157,7 @@ There are also certain string values that have special features in-game, as seen
 
 * **Avoid:** This value suggests that the pawn should avoid this terrain if possible. It's not entirely impassable, but the pawn will treat it as a less desirable path.
 
-* **Unsafe:** The pawn considers this terrain to be unsafe. It will never enter unsafe terrain on its own, and it will actively seek safer terrain if it finds itself over unsafe terrain. Unsafe should only be used for terrains that are impassable in vanilla, or for marking all land terrain as unsafe. Other combinations will lead to pathfinding bugs.
+* **Unsafe:** The pawn considers this terrain to be unsafe. It will never enter unsafe terrain on its own, and it will actively seek safer terrain if it finds itself over unsafe terrain. Unsafe should only be used for terrains that are impassable in vanilla, or for marking all land terrain as unsafe. Other combinations are unsupported and could lead to pathfinding bugs.
 
 * **Impassable:** The terrain is entirely impassable for the pawn. The pawn will not consider this terrain as a valid path under any circumstance. This value should only be used for debugging purposes.
 
