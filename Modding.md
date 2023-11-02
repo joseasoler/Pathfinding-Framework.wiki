@@ -26,7 +26,7 @@ Pawns can acquire their movement type from various sources. Here's a list of val
 
 ### Note on Prioritization
 
-Always be aware of movement type priorities, especially when a pawn has potential sources providing different movement types. To ensure consistent and predictable behavior, the framework will always choose the movement type with the highest assigned priority.
+Be aware of movement type priorities when a pawn has potential sources providing different movement types. The framework will always choose the assigned movement type with the highest priority.
 
 ### How to use
 
