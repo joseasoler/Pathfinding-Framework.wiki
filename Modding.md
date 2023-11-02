@@ -120,6 +120,8 @@ https://github.com/joseasoler/Pathfinding-Framework/blob/main/1.4/Core/Defs/Move
   <ignoreThings>BOOLEAN</ignoreThings>
   <penAnimalsDisallowed>BOOLEAN</penAnimalsDisallowed>
   <manhuntersRequireWater>BOOLEAN</manhuntersRequireWater>
+  <ignoreColonyReachability>BOOLEAN</ignoreColonyReachability>
+  <ignoreAvoidWander>BOOLEAN</ignoreAvoidWander>
 </MovementDef>
 ```
 
@@ -146,6 +148,10 @@ https://github.com/joseasoler/Pathfinding-Framework/blob/main/1.4/Core/Defs/Move
 * `penAnimalsDisallowed`: Marks this movement type as not intended for penned animals. This field is optional and defaults to `false`.
 
 * `manhuntersRequireWater`: When set, animals with this movement type can only appear as manhunters on world tiles with access to water. This field is optional and defaults to `false`.
+
+* `ignoreColonyReachability`: If this flag is set, animals with this movement type will be able to spawn in points from which it is not possible to reach the colony.
+
+* `ignoreAvoidWander`: When this flag is set, the pawns ignore the "avoidWander" value of vanilla terrains.
 
 ### Path costs
 
